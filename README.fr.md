@@ -69,6 +69,16 @@ spécification log-linéaire qui fait tenir le modèle. Cinq classifieurs ont é
 24 000 parfums, dont les quatre retenus comparés sur ROC. Un bot de bataille navale gagne
 74,3 % de 300 parties en tournoi toutes rondes.
 
+**[reader-ergonomics](https://github.com/Tewf/reader-ergonomics)** · [le parcourir ↗](https://tewf.github.io/reader-ergonomics/)
+
+Ce que les sciences cognitives, la psycholinguistique et le génie logiciel ont mesuré sur
+l'écriture qui coûte le moins possible au lecteur, rassemblé dans un standard où chaque
+principe dit la force de ses preuves. Ses vérifications ne demandent que la bibliothèque
+standard de Python : les constats exacts font échouer l'exécution, et les questions
+qu'aucun programme ne peut trancher sont écrites dans un fichier pour qu'une personne
+les règle. Une seule personne le maintient avec des agents d'IA, et il n'est pas relu
+par des pairs.
+
 ---
 
 | | |

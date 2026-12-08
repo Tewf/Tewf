@@ -64,6 +64,15 @@ specification is what makes the model work. Five classifiers were evaluated over
 fragrances, and the four retained compared on ROC. A Battleship bot wins 74.3% of 300
 round-robin games.
 
+**[reader-ergonomics](https://github.com/Tewf/reader-ergonomics)** · [browse it ↗](https://tewf.github.io/reader-ergonomics/)
+
+What cognitive science, psycholinguistics and software engineering have measured about
+writing that costs the reader as little as possible, in one graded standard: each
+principle says how strong its evidence is. Its checks need only the Python standard
+library; an exact finding fails the run, and the questions a program cannot answer are
+written to a file for a person to settle. One maintainer keeps it with AI agents, and it
+is not peer reviewed.
+
 ---
 
 | | |
