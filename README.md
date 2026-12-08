@@ -28,17 +28,18 @@ rank is a fact about the map and not an artefact of rounding.
 
 Multiplications are half the cost; the additions are set by how many nonzero entries the
 operators carry. On the operators of a published rank-23 ⟨3,3,3⟩ scheme it takes **221
-nonzeros to 128**, and 128 is the **least any change of basis can leave** rather than the
+nonzeros to 128**. That 128 is the **least any change of basis can leave**, not merely the
 best found. `main` holds what won; `rejected-experiments` holds what lost, with evidence.
 
 **[IA-Economie-Strategique](https://github.com/Tewf/IA-Economie-Strategique)** · [browse it ↗](https://tewf.github.io/IA-Economie-Strategique/) · [the article ↗](https://tewf.github.io/IA-Economie-Strategique/article/paper.html) · *GAEL, UGA and INRAE · supervised by Alexis Garapin and Olivier Bonroy · January to April 2025*
 
 Do pricing algorithms sustain tacit collusion or break it? The internship proposed two
 mechanisms without running either, and I have since run both. The imitation agent finishes
-**eighth of eight, behind a coin flip**. Five local language models then played 220
-matches: handed a mutually defecting opening, **three of the four readable ones never leave
-it**, and a non-binding message frees exactly one. Escaping an imposed regime is a property
-of the model rather than of the channel.
+**eighth of eight, behind a coin flip**.
+
+Five local language models then played 220 matches: handed a mutually defecting opening,
+**three of the four readable ones never leave it**, and a non-binding message frees exactly
+one. Escaping an imposed regime is a property of the model rather than of the channel.
 
 **[FrankWolfe.jl](https://github.com/ZIB-IOL/FrankWolfe.jl/pull/649)** · [the measurements ↗](https://github.com/Tewf/frankwolfe-active-set-lookup) · *upstream contribution, merged September 2026*
 
@@ -52,16 +53,16 @@ repository.
 **[after-hours](https://github.com/Tewf/after-hours)** · [browse it ↗](https://tewf.github.io/after-hours/)
 
 A CNN learning Flappy Bird from raw pixels, where the largest gain came from the
-observation rather than a hyperparameter: taking the blue channel instead of a luminance
+observation rather than a hyperparameter. Taking the blue channel instead of a luminance
 greyscale moved the agent from 0.4 pipes to **12.65** at the same 250k steps. Alongside it,
 a 3-SAT solver over GF(2) and the French income tax modelled with the Lambert W function.
 
 **[University-Coursework](https://github.com/Tewf/University-Coursework)** · [browse it ↗](https://tewf.github.io/University-Coursework/)
 
 The Licence MIASHS and the M1 AI at UGA, end to end: hedonic pricing where the log-linear
-specification is what makes the model work, five classifiers evaluated over 24 000
-fragrances and the four retained compared on ROC, and a Battleship bot winning 74.3% of
-300 round-robin games.
+specification is what makes the model work. Five classifiers were evaluated over 24 000
+fragrances, and the four retained compared on ROC. A Battleship bot wins 74.3% of 300
+round-robin games.
 
 ---
 

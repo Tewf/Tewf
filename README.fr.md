@@ -29,7 +29,7 @@ flottant, donc un rang annoncé est un fait sur l'application et non un artefact
 
 Les multiplications ne sont que la moitié du coût : les additions, elles, tiennent au
 nombre de coefficients non nuls des opérateurs. Sur ceux d'un schéma ⟨3,3,3⟩ de rang 23
-déjà publié, il passe de **221 non-nuls à 128**, et 128 est le **minimum que tout
+déjà publié, il passe de **221 non-nuls à 128**. Ce 128 est le **minimum que tout
 changement de base peut atteindre**, non le meilleur résultat trouvé. `main` garde ce qui
 a gagné ; `rejected-experiments` garde ce qui a perdu, avec ses preuves.
 
@@ -38,10 +38,12 @@ a gagné ; `rejected-experiments` garde ce qui a perdu, avec ses preuves.
 Les algorithmes de tarification entretiennent-ils la collusion tacite ou la rompent-ils ?
 Le stage a proposé deux mécanismes sans en exécuter aucun, et je les ai depuis exécutés
 tous les deux. L'agent d'imitation termine **huitième sur huit, derrière un tirage à pile
-ou face**. Cinq modèles de langage locaux ont ensuite joué 220 matchs : placés sur une
-ouverture de défection mutuelle, **trois des quatre modèles lisibles n'en sortent jamais**,
-et un message non contraignant n'en libère exactement qu'un. Sortir d'un régime imposé est
-une propriété du modèle plutôt que du canal.
+ou face**.
+
+Cinq modèles de langage locaux ont ensuite joué 220 matchs : placés sur une ouverture de
+défection mutuelle, **trois des quatre modèles lisibles n'en sortent jamais**, et un
+message non contraignant n'en libère exactement qu'un. Sortir d'un régime imposé est une
+propriété du modèle plutôt que du canal.
 
 **[FrankWolfe.jl](https://github.com/ZIB-IOL/FrankWolfe.jl/pull/649)** · [les mesures ↗](https://github.com/Tewf/frankwolfe-active-set-lookup) · *contribution amont, fusionnée en septembre 2026*
 
@@ -55,7 +57,7 @@ sur exécutions réelles dans leur propre dépôt.
 **[after-hours](https://github.com/Tewf/after-hours)** · [parcourir ↗](https://tewf.github.io/after-hours/)
 
 Un CNN qui apprend Flappy Bird à partir des pixels bruts, où le plus grand gain vient de
-l'observation et non d'un hyperparamètre : prendre le canal bleu plutôt qu'un niveau de
+l'observation et non d'un hyperparamètre. Prendre le canal bleu plutôt qu'un niveau de
 gris de luminance fait passer l'agent de 0,4 à **12,65** tuyaux au même budget de 250k pas.
 À côté, un solveur 3-SAT sur GF(2) et l'impôt français modélisé avec la fonction W de
 Lambert.
@@ -63,8 +65,8 @@ Lambert.
 **[University-Coursework](https://github.com/Tewf/University-Coursework)** · [parcourir ↗](https://tewf.github.io/University-Coursework/)
 
 La Licence MIASHS et le M1 IA à l'UGA, de bout en bout : des prix hédoniques où c'est la
-spécification log-linéaire qui fait tenir le modèle, cinq classifieurs évalués sur 24 000
-parfums dont les quatre retenus comparés sur ROC, et un bot de bataille navale qui gagne
+spécification log-linéaire qui fait tenir le modèle. Cinq classifieurs ont été évalués sur
+24 000 parfums, dont les quatre retenus comparés sur ROC. Un bot de bataille navale gagne
 74,3 % de 300 parties en tournoi toutes rondes.
 
 ---
