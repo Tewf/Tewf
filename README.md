@@ -59,10 +59,11 @@ a 3-SAT solver over GF(2) and the French income tax modelled with the Lambert W 
 
 **[University-Coursework](https://github.com/Tewf/University-Coursework)** · [browse it ↗](https://tewf.github.io/University-Coursework/)
 
-The Licence MIASHS and the M1 AI at UGA, end to end: hedonic pricing where the log-linear
-specification is what makes the model work. Five classifiers were evaluated over 24 000
-fragrances, and the four retained compared on ROC. A Battleship bot wins 74.3% of 300
-round-robin games.
+The Licence MIASHS and the M1 AI at UGA, end to end. A C++20 travelling salesman solver:
+its furthest-pair insertion lands a median 7.6% above the optimum on 15 TSPLIB instances,
+and every tour is drawn. Hedonic pricing on open property data, where the log-linear
+specification is what makes the model work, and five classifiers evaluated over 24 000
+fragrances.
 
 **[reader-ergonomics](https://github.com/Tewf/reader-ergonomics)** · [browse it ↗](https://tewf.github.io/reader-ergonomics/)
 

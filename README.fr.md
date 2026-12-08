@@ -64,10 +64,11 @@ Lambert.
 
 **[University-Coursework](https://github.com/Tewf/University-Coursework)** · [parcourir ↗](https://tewf.github.io/University-Coursework/)
 
-La Licence MIASHS et le M1 IA à l'UGA, de bout en bout : des prix hédoniques où c'est la
-spécification log-linéaire qui fait tenir le modèle. Cinq classifieurs ont été évalués sur
-24 000 parfums, dont les quatre retenus comparés sur ROC. Un bot de bataille navale gagne
-74,3 % de 300 parties en tournoi toutes rondes.
+La Licence MIASHS et le M1 IA à l'UGA, de bout en bout. Un solveur du voyageur de commerce
+en C++20 : son insertion par paire la plus éloignée termine en médiane 7,6 % au-dessus de
+l'optimum sur 15 instances TSPLIB, et chaque tournée est dessinée. Des prix hédoniques sur
+des données foncières ouvertes, où c'est la spécification log-linéaire qui fait tenir le
+modèle, et cinq classifieurs évalués sur 24 000 parfums.
 
 **[reader-ergonomics](https://github.com/Tewf/reader-ergonomics)** · [le parcourir ↗](https://tewf.github.io/reader-ergonomics/)
 
